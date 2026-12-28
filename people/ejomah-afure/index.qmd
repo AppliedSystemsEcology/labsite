@@ -1,0 +1,44 @@
+---
+title: Afure Ejomah  
+last: Ejomah
+first: Afure
+people_group: gradstudent
+education: 
+subtitle: Ph.D. Student, Entomology
+blurb: 
+description: she/her
+image: ../_images/ejomah-afure.jpg
+toc: false
+listing:
+  id: pubs
+  template: ../../_ejs/publications.ejs
+  contents: ../../publications/**/*.qmd
+  sort: pub_number desc
+  filter-ui: true
+  include:
+    author: 
+page-layout: full
+about:
+  id: about
+  template: trestles
+  image-shape: round
+  image: ../_images/ejomah-afure.jpg
+---
+
+<hr>
+
+::: {#about}
+
+{{< meta blurb >}}
+
+## Education
+
+{{< meta education >}}
+
+<br>
+:::
+
+## {{< meta first >}}'s Group Publications
+
+::: {#pubs}
+:::

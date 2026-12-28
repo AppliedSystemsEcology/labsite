@@ -9,7 +9,7 @@ education: M.S. | Oregon State University <br> B.S. | Agriculture and Forestry U
 subtitle: Ph.D. Student, Entomology/INTAD
 blurb: ''
 description: she/her
-image: ../_images/_template.jpg
+image: ../_images/tiwari-grace.jpg
 toc: false
 listing:
   id: pubs
@@ -24,7 +24,7 @@ about:
   id: about
   template: trestles
   image-shape: round
-  image: ../_images/_template.jpg
+  image: ../_images/tiwari-grace.jpg
   links:
   - icon: envelope
     text: Email

@@ -4,12 +4,12 @@ last: Muniz
 middle: Lassiter
 first: Marie
 people_group: gradstudent
-education: Ph.D. | University of North Texas <br> B.S.
+education: B.S. | University of North Texas
 subtitle: Ph.D. Student, Entomology
 blurb: I am interested in how environmental and anthropogenic stressors impact important
   pollinator behaviors.
 description: she/her
-image: ../_images/_template.jpg
+image: ../_images/muniz-marie.jpg
 toc: false
 listing:
   id: pubs
@@ -24,7 +24,7 @@ about:
   id: about
   template: trestles
   image-shape: round
-  image: ../_images/_template.jpg
+  image: ../_images/muniz-marie.jpg
   links:
   - icon: envelope
     text: Email
