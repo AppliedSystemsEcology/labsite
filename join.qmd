@@ -2,8 +2,36 @@
 title: "Join the lab"
 ---
 
-Join the lab
+Please fill out the information below.
 
-current recruitment status
+```{=html}
+<form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+  <div class="mb-3">
+    <label for="name" class="form-label">Name</label>
+    <input type="text" class="form-control" id="name" name="name" required>
+  </div>
 
-contact info
+  <div class="mb-3">
+    <label for="email" class="form-label">Email</label>
+    <input type="email" class="form-control" id="email" name="email" required>
+  </div>
+
+  <div class="mb-3">
+    <label for="position" class="form-label">Position of interest</label>
+    <select class="form-select" id="position" name="position">
+      <option>Undergraduate researcher</option>
+      <option>Graduate student</option>
+      <option>Technician</option>
+      <option>Postdoc</option>
+      <option>Other</option>
+    </select>
+  </div>
+
+  <div class="mb-3">
+    <label for="interests" class="form-label">Research interests</label>
+    <textarea class="form-control" id="interests" name="interests" rows="5"></textarea>
+  </div>
+
+  <button type="submit" class="btn btn-primary">Submit</button>
+</form>
+```
